@@ -1,6 +1,6 @@
 <!-- ============ HERO ============ -->
 <a href="https://github.com/Anand09-in">
-  <img src="./assets/banner.svg" width="100%" alt="Anand Kumar Sahu — AI / ML Engineer" />
+  <img src="Banner.svg" width="100%" alt="Anand Kumar Sahu — AI / ML Engineer" />
 </a>
 
 <div align="center">
