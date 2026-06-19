@@ -1,0 +1,115 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="accentH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="32%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0A0E1A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#1A2438" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+
+  <!-- base -->
+  <rect width="1200" height="320" rx="16" fill="#0A0E1A"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="none" stroke="#1F2A40" stroke-width="1"/>
+
+  <!-- ============ NODE GRAPH (right) ============ -->
+  <g stroke="url(#accentH)" stroke-width="1.4" opacity="0.30">
+    <line x1="840" y1="95"  x2="985" y2="80"/>
+    <line x1="840" y1="95"  x2="985" y2="135"/>
+    <line x1="840" y1="160" x2="985" y2="135"/>
+    <line x1="840" y1="160" x2="985" y2="190"/>
+    <line x1="840" y1="225" x2="985" y2="190"/>
+    <line x1="840" y1="225" x2="985" y2="245"/>
+    <line x1="985" y1="80"  x2="1115" y2="120"/>
+    <line x1="985" y1="135" x2="1115" y2="120"/>
+    <line x1="985" y1="190" x2="1115" y2="200"/>
+    <line x1="985" y1="245" x2="1115" y2="200"/>
+  </g>
+
+  <!-- travelling data packets -->
+  <g fill="#5EEAD4">
+    <circle r="3.2">
+      <animate attributeName="cx" values="840;985" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="95;135"  dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2">
+      <animate attributeName="cx" values="840;985" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="160;190" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2">
+      <animate attributeName="cx" values="985;1115" dur="2.0s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="135;120"  dur="2.0s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.0s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2">
+      <animate attributeName="cx" values="985;1115" dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="190;200"  dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.2">
+      <animate attributeName="cx" values="840;985" dur="2.8s" begin="1.3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="225;245" dur="2.8s" begin="1.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.8s" begin="1.3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- nodes -->
+  <g>
+    <g fill="#0A0E1A" stroke="url(#accent)" stroke-width="2">
+      <circle cx="840" cy="95"  r="7"/>
+      <circle cx="840" cy="160" r="7"/>
+      <circle cx="840" cy="225" r="7"/>
+      <circle cx="985" cy="80"  r="7"/>
+      <circle cx="985" cy="135" r="7"/>
+      <circle cx="985" cy="190" r="7"/>
+      <circle cx="985" cy="245" r="7"/>
+    </g>
+    <!-- output nodes glow -->
+    <circle cx="1115" cy="120" r="9" fill="url(#accent)">
+      <animate attributeName="r" values="9;11;9" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1115" cy="200" r="9" fill="url(#accent)">
+      <animate attributeName="r" values="9;11;9" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- ============ TEXT (left) ============ -->
+  <!-- terminal eyebrow -->
+  <text x="72" y="74" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#5EEAD4" letter-spacing="1">$ whoami</text>
+  <rect x="164" y="63" width="9" height="15" fill="#5EEAD4">
+    <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- name -->
+  <text x="70" y="138" font-size="56" font-weight="800" fill="#F8FAFC" letter-spacing="-1">Anand Kumar Sahu</text>
+
+  <!-- role -->
+  <text x="72" y="184" font-size="29" font-weight="700" fill="url(#accentH)">AI / ML Engineer</text>
+
+  <!-- tagline -->
+  <text x="72" y="221" font-size="19" fill="#94A3B8">I build production-grade RAG systems, real-time ML &amp; data platforms.</text>
+
+  <!-- mono keyword strip -->
+  <text x="73" y="262" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#64748B" letter-spacing="0.5">agentic-rag<tspan fill="#3B82F6">  ·  </tspan>streaming-ml<tspan fill="#3B82F6">  ·  </tspan>aws<tspan fill="#3B82F6">  ·  </tspan>terraform<tspan fill="#3B82F6">  ·  </tspan>mlops</text>
+
+  <!-- bottom accent bar -->
+  <rect x="72" y="286" width="120" height="4" rx="2" fill="url(#accentH)"/>
+</svg>
