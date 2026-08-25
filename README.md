@@ -100,8 +100,8 @@ End-to-end **AWS medallion lakes** — Lambda → Glue/PySpark → dbt → Athen
 
 <div align="center">
 
-<a href="https://github.com/Anand09-in/Meridian">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Anand09-in&repo=Meridian&theme=tokyonight&hide_border=true&show_owner=false" alt="Meridian" />
+<a href="https://github.com/Anand09-in/Vyom">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Anand09-in&repo=vyom&theme=tokyonight&hide_border=true&show_owner=false" alt="vyom" />
 </a>
 <a href="https://github.com/Anand09-in/urbanpulse">
   <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Anand09-in&repo=urbanpulse&theme=tokyonight&hide_border=true&show_owner=false" alt="UrbanPulse" />
