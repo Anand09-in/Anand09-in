@@ -96,39 +96,51 @@ End-to-end **AWS medallion lakes** — Lambda → Glue/PySpark → dbt → Athen
 
 ## 🚀 Flagship Projects
 
-<p><i>Production systems, not notebooks. Each one ships with IaC, CI/CD, and monitoring.</i></p>
+> *Production systems, not notebooks. Each one ships with IaC, CI/CD, and monitoring.*
 
-<div align="center">
+### 🤖 [Vyom — Agentic RAG for Indian Finance](https://github.com/Anand09-in/vyom)
+Multi-source agentic RAG over Indian financial data (BSE filings, RBI macro, SEBI circulars). LangGraph `classify → retrieve → grade → generate` loop with Self-RAG-style correction, hybrid **pgvector + BM25** retrieval fused via RRF, and a **RAGAS** faithfulness gate in CI. Serverless on Lambda to stay near-zero cost.
 
-<a href="https://github.com/Anand09-in/Vyom">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Anand09-in&repo=vyom&theme=tokyonight&hide_border=true&show_owner=false" alt="vyom" />
-</a>
-<a href="https://github.com/Anand09-in/urbanpulse">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Anand09-in&repo=urbanpulse&theme=tokyonight&hide_border=true&show_owner=false" alt="UrbanPulse" />
-</a>
-<br/>
-<a href="https://github.com/Anand09-in/veloshelf">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Anand09-in&repo=veloshelf&theme=tokyonight&hide_border=true&show_owner=false" alt="veloshelf" />
-</a>
-<a href="https://github.com/Anand09-in/Ocular_Disease_Recognition">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Anand09-in&repo=Ocular_Disease_Recognition&theme=tokyonight&hide_border=true&show_owner=false" alt="Ocular Disease Recognition" />
-</a>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
-</div>
+### 🚕 [UrbanPulse — NYC Taxi Analytics Pipeline](https://github.com/Anand09-in/UrbanPulse)
+End-to-end **medallion pipeline** (Bronze → Silver → Gold) on AWS over NYC TLC taxi data. Kafka + Lambda ingestion, **Glue PySpark** ETL, **dbt** with 14+ data-quality tests, Athena, Airflow on EC2, GitHub Actions OIDC CI/CD, and CloudWatch monitoring — all within the AWS Free Tier.
 
-<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
-## 📊 Languages I Actually Ship In
+### 🛒 [Veloshelf — Quick-Commerce Streaming ML](https://github.com/Anand09-in/veloshelf)
+Production-grade quick-commerce streaming platform. **Kafka + PyFlink** feature pipeline, **XGBoost** demand forecaster and **Isolation Forest** anomaly detector, MLflow hot-swap scoring, **Evidently** drift detection driving a **Dagster** closed-loop retrain, with Prometheus/Grafana observability.
 
-<div align="center">
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Flink](https://img.shields.io/badge/PyFlink-E6526F?style=flat-square&logo=apacheflink&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![Dagster](https://img.shields.io/badge/Dagster-654FF0?style=flat-square&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
-<!-- Weighted by repo + size and excludes notebook/config bloat, so it reflects
-     real engineering instead of inflated .ipynb byte counts -->
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anand09-in&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&hide=jupyter%20notebook,procfile,dockerfile&size_weight=1&count_weight=1" alt="Most used languages" />
+<!-- 🔧 Verify the repo slug and adjust the framework badges to match your actual stack -->
+### 👁️ [Ocular Disease Recognition](https://github.com/Anand09-in/Ocular-Disease-Recognition)
+Deep-learning classifier that detects ocular diseases from retinal fundus images, with an end-to-end training and evaluation workflow.
 
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 
-<br/>
 
 ## 📫 Let's Build Something
 
