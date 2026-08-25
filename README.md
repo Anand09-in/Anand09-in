@@ -32,7 +32,7 @@
 <td width="33%" align="center" valign="top">
 
 ### 🧭 Agentic RAG
-Multi-source retrieval systems that **ground every answer** in real data — SEC, USPTO, FRED — with LangGraph agents orchestrating the reasoning.
+Multi-source retrieval systems that **ground every answer** in real data — BSE filings, Sebi Circulars, RBI macro data — with LangGraph agents orchestrating the reasoning.
 
 </td>
 <td width="33%" align="center" valign="top">
@@ -107,8 +107,8 @@ End-to-end **AWS medallion lakes** — Lambda → Glue/PySpark → dbt → Athen
   <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Anand09-in&repo=urbanpulse&theme=tokyonight&hide_border=true&show_owner=false" alt="UrbanPulse" />
 </a>
 <br/>
-<a href="https://github.com/Anand09-in/anomaly-on-binance-crypto">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Anand09-in&repo=anomaly-on-binance-crypto&theme=tokyonight&hide_border=true&show_owner=false" alt="Real-Time Crypto Anomaly Detection" />
+<a href="https://github.com/Anand09-in/veloshelf">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Anand09-in&repo=veloshelf&theme=tokyonight&hide_border=true&show_owner=false" alt="veloshelf" />
 </a>
 <a href="https://github.com/Anand09-in/Ocular_Disease_Recognition">
   <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Anand09-in&repo=Ocular_Disease_Recognition&theme=tokyonight&hide_border=true&show_owner=false" alt="Ocular Disease Recognition" />
