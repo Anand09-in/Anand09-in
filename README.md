@@ -132,7 +132,7 @@ Production-grade quick-commerce streaming platform. **Kafka + PyFlink** feature 
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
 <!-- 🔧 Verify the repo slug and adjust the framework badges to match your actual stack -->
-### 👁️ [Ocular Disease Recognition](https://github.com/Anand09-in/Ocular-Disease-Recognition)
+### 👁️ [Ocular Disease Recognition](https://github.com/Anand09-in/Ocular_Disease_Recognition)
 Deep-learning classifier that detects ocular diseases from retinal fundus images, with an end-to-end training and evaluation workflow.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
